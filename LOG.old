@@ -1,0 +1,52 @@
+2025/09/06-14:33:33.847 26b0c Reusing MANIFEST C:\Users\Administrator\AppData\Local\Google\Chrome\User Data\Default\Local Extension Settings\nkbihfbeogaeaoehlefnkodbefgpgknn/MANIFEST-065206
+2025/09/06-14:33:33.850 26b0c Recovering log #88294
+2025/09/06-14:33:34.544 26b0c Level-0 table #88297: started
+2025/09/06-14:33:34.653 26b0c Level-0 table #88297: 12198327 bytes OK
+2025/09/06-14:33:34.660 26b0c Delete type=0 #88294
+2025/09/06-14:33:34.664 26ac0 Compacting 4@0 + 0@1 files
+2025/09/06-14:33:35.096 26ac0 Generated table #88299@0: 1 keys, 12198327 bytes
+2025/09/06-14:33:35.103 26ac0 Compacted 4@0 + 0@1 files => 12198327 bytes
+2025/09/06-14:33:35.103 26ac0 compacted to: files[ 0 1 2 0 0 0 0 ]
+2025/09/06-14:33:35.104 26ac0 Delete type=2 #88290
+2025/09/06-14:33:35.104 26ac0 Delete type=2 #88293
+2025/09/06-14:33:35.104 26ac0 Delete type=2 #88295
+2025/09/06-14:33:35.104 26ac0 Delete type=2 #88297
+2025/09/06-14:33:35.113 26ac0 Compacting 1@1 + 1@2 files
+2025/09/06-14:33:35.371 26ac0 Generated table #88300@1: 1 keys, 12198327 bytes
+2025/09/06-14:33:35.374 26ac0 Compacted 1@1 + 1@2 files => 12198327 bytes
+2025/09/06-14:33:35.374 26ac0 compacted to: files[ 0 0 2 0 0 0 0 ]
+2025/09/06-14:33:35.375 26ac0 Delete type=2 #88288
+2025/09/06-14:33:35.375 26ac0 Delete type=2 #88299
+2025/09/06-14:33:47.418 26b0c Level-0 table #88302: started
+2025/09/06-14:33:47.554 26b0c Level-0 table #88302: 12197328 bytes OK
+2025/09/06-14:33:47.556 26b0c Delete type=0 #88298
+2025/09/06-14:33:47.560 26b0c Compacting 1@1 + 1@2 files
+2025/09/06-14:33:47.708 26b0c Generated table #88303@1: 1 keys, 12197328 bytes
+2025/09/06-14:33:47.710 26b0c Compacted 1@1 + 1@2 files => 12197328 bytes
+2025/09/06-14:33:47.710 26b0c compacted to: files[ 0 0 2 0 0 0 0 ]
+2025/09/06-14:33:47.710 26b0c Delete type=2 #88300
+2025/09/06-14:33:47.711 26b0c Delete type=2 #88302
+2025/09/06-14:33:51.929 26b0c Level-0 table #88305: started
+2025/09/06-14:33:51.992 26b0c Level-0 table #88305: 3870572 bytes OK
+2025/09/06-14:33:51.993 26b0c Delete type=0 #88301
+2025/09/06-14:34:01.987 26b0c Level-0 table #88307: started
+2025/09/06-14:34:02.056 26b0c Level-0 table #88307: 3879546 bytes OK
+2025/09/06-14:34:02.058 26b0c Delete type=0 #88304
+2025/09/06-14:34:06.978 26b0c Level-0 table #88309: started
+2025/09/06-14:34:07.045 26b0c Level-0 table #88309: 3879482 bytes OK
+2025/09/06-14:34:07.048 26b0c Delete type=0 #88306
+2025/09/06-14:34:22.008 26b0c Level-0 table #88311: started
+2025/09/06-14:34:22.073 26b0c Level-0 table #88311: 3879280 bytes OK
+2025/09/06-14:34:22.075 26b0c Delete type=0 #88308
+2025/09/06-14:34:34.834 26b0c Level-0 table #88313: started
+2025/09/06-14:34:34.903 26b0c Level-0 table #88313: 3879557 bytes OK
+2025/09/06-14:34:34.905 26b0c Delete type=0 #88310
+2025/09/06-14:34:34.907 26ac0 Compacting 4@0 + 1@1 files
+2025/09/06-14:34:35.066 26ac0 Generated table #88314@0: 1 keys, 3879557 bytes
+2025/09/06-14:34:35.071 26ac0 Compacted 4@0 + 1@1 files => 3879557 bytes
+2025/09/06-14:34:35.072 26ac0 compacted to: files[ 0 1 2 0 0 0 0 ]
+2025/09/06-14:34:35.072 26ac0 Delete type=2 #88305
+2025/09/06-14:34:35.072 26ac0 Delete type=2 #88307
+2025/09/06-14:34:35.072 26ac0 Delete type=2 #88309
+2025/09/06-14:34:35.072 26ac0 Delete type=2 #88311
+2025/09/06-14:34:35.072 26ac0 Delete type=2 #88313
